@@ -28,6 +28,9 @@ nilearn_data/
 nilearn_cache/
 notebooks/nilearn_cache/
 
+# Session handoff (local only)
+CLAUDE.md
+
 # OS
 .DS_Store
 Thumbs.db
