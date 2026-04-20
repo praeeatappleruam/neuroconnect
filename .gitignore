@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large derived artifacts (derivable from source)
+results/*.npz
+results/*.pt
+results/*.pkl
+results/*.joblib
+!results/.gitkeep
+
+# nilearn download cache (large, local)
+nilearn_data/
+nilearn_cache/
+notebooks/nilearn_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
